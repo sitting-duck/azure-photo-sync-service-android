@@ -1,0 +1,84 @@
+# -----------------------------
+# Android / Gradle
+# -----------------------------
+.gradle/
+build/
+**/build/
+local.properties
+.cxx/
+.externalNativeBuild/
+
+# -----------------------------
+# Android Studio / IntelliJ
+# -----------------------------
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# Keep shared project settings if you ever want them later:
+# !.idea/codeStyles/
+# !.idea/inspectionProfiles/
+
+# -----------------------------
+# Mac / OS junk
+# -----------------------------
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# -----------------------------
+# Logs / temp
+# -----------------------------
+*.log
+*.tmp
+*.swp
+*.swo
+
+# -----------------------------
+# Kotlin / Java
+# -----------------------------
+*.class
+out/
+
+# -----------------------------
+# Keystores / signing
+# -----------------------------
+*.jks
+*.keystore
+*.pem
+*.p12
+
+# -----------------------------
+# Secrets / env-ish files
+# -----------------------------
+.env
+.env.*
+secret.properties
+secrets.properties
+apikeys.properties
+
+# -----------------------------
+# Android captures / exports
+# -----------------------------
+captures/
+*.apk
+*.aab
+
+# -----------------------------
+# Firebase / Google services
+# -----------------------------
+google-services.json
+serviceAccount.json
+
+# -----------------------------
+# NDK / CMake cache
+# -----------------------------
+.cmake/
+obj/
+
+# -----------------------------
+# KSP / kapt / generated
+# -----------------------------
+generated/
+
