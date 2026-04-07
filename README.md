@@ -1,0 +1,1 @@
+# azure-photo-sync-service-android
